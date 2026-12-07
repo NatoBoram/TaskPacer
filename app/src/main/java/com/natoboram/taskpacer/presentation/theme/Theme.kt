@@ -5,13 +5,13 @@ import androidx.wear.compose.material3.MaterialTheme
 
 @Composable
 fun TaskPacerTheme(
-    content: @Composable () -> Unit
+	content: @Composable () -> Unit
 ) {
-    /**
-     * Empty theme to customize for your app.
-     * See: https://developer.android.com/jetpack/compose/designsystems/custom
-     */
-    MaterialTheme(
-        content = content
-    )
+	/**
+	 * Empty theme to customize for your app.
+	 * See: https://developer.android.com/jetpack/compose/designsystems/custom
+	 */
+	MaterialTheme(
+		content = content
+	)
 }
